@@ -1,0 +1,18 @@
+DEMONSTRATION ONLY - FICTIONAL INVOICE
+Invoice number: ACME-INV-001
+Vendor: Acme Services
+Bill to: Example Company
+Invoice date: 2026-06-01
+Due date: 2026-07-01
+Contract: ACME-2026-001
+Currency: USD
+
+Description          Quantity    Unit price    Line amount
+Consulting day       2           1000.00       2000.00
+Support package      1            500.00        500.00
+
+Subtotal: USD 2500.00
+Tax (20%): USD 500.00
+Total: USD 3000.00
+
+Agreed prices and arithmetic match the fictional contract.

@@ -1,0 +1,18 @@
+DEMONSTRATION ONLY - FICTIONAL INVOICE REQUIRING REVIEW
+Invoice number: ACME-INV-002
+Vendor: Acme Services
+Bill to: Example Company
+Invoice date: 2026-06-01
+Due date: 2026-07-01
+Contract: ACME-2026-001
+Currency: USD
+
+Description          Quantity    Unit price    Line amount
+Consulting day       4           1000.00       4000.00
+Support package      2            500.00       1000.00
+
+Subtotal: USD 5000.00
+Tax (20%): USD 1000.00
+Total: USD 6000.00
+
+Agreed prices and arithmetic match; total exceeds the USD 5000 review threshold.

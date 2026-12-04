@@ -1,0 +1,22 @@
+DEMONSTRATION ONLY - FICTIONAL COMPANY CONTRACT
+Contract: ACME-2026-001
+Supplier / vendor: Acme Services
+Customer: Example Company
+Currency: USD
+Effective: January 1, 2026 through December 31, 2026
+
+1. Agreed services and unit prices
+Consulting day: USD 1,000.00 per day.
+Support package: USD 500.00 per package.
+No additional charges, substitutions, or price increases without written approval.
+
+2. Invoicing
+Each invoice must identify Acme Services and show quantity, unit price,
+line amount, subtotal, tax, total, currency, and invoice number.
+Tax for these fictional samples is 20 percent of the subtotal.
+Payment is due within 30 days of the invoice date.
+
+3. Human control
+Invoices totaling more than USD 5,000.00 require explicit human approval.
+Price discrepancies, inconsistent arithmetic, or uncertain evidence require review.
+This sample agreement and its tax rate are not legal or tax advice.
