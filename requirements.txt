@@ -2,7 +2,7 @@ fastapi==0.135.2
 uvicorn==0.42.0
 pydantic==2.12.5
 pydantic-settings==2.16.4
-python-multipart==0.0.22
+python-multipart==0.0.34
 defusedxml==0.7.1
 docling==2.156.0
 docling-core[chunking-openai]==2.109.0
