@@ -9,7 +9,7 @@ docling-core[chunking-openai]==2.109.0
 llama-index-core==0.14.26
 llama-index-vector-stores-qdrant==0.11.0
 qdrant-client==1.20.0
-langgraph==1.2.2
+langgraph==1.2.25
 langgraph-checkpoint-postgres==3.0.5
 langgraph-checkpoint-sqlite==3.0.3
 psycopg[binary,pool]==3.3.3
